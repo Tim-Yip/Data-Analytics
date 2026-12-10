@@ -1,0 +1,31 @@
+∗ What does a value in this column represent? What values might you see here?
+
+In the categories table, the columns are CategoryID, CategoryName, Description, and Picture. A value you can find in the CategoryID column would be a numerical value. 
+
+∗ Is this column a part of the primary key to this table?
+
+Yes, CategoryID is the primary key.
+
+∗ Is this column a part of a foreign key that points to a record in another table?
+
+No, it is not a foreign key.
+
+∗ Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+
+Yes, the column is used to establish relations between different tables. 
+
+∗ Do you believe this column is appropriately named for Data Analysis purposes?
+
+Yes, each item has a unique ID.
+
+∗ If not, what might be a more appropriate name?
+
+
+
+∗ What might be the data type and format for this column in a Power BI Model?
+
+Int
+
+∗ Can you think of any calculations where this column data might be used?
+
+There will not be any calculations because the value is used to identify each category. 
